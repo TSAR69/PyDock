@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "dock": {
+    "position": "bottom",
+    "monitor": 0,
+    "icon_size": 64,
+    "magnification": true,
+    "max_scale": 1.4,
+    "spacing": 12,
+    "transparency": 0.85,
+    "auto_hide": false,
+    "animation_speed": 1.0,
+    "show_labels": true,
+    "show_recent": true,
+    "show_downloads": true,
+    "max_recent": 3
+  },
+  "menubar": {
+    "visible": true,
+    "position": "top",
+    "monitor": 0,
+    "transparency": 0.9,
+    "auto_hide": false,
+    "clock_format": "12h",
+    "show_seconds": false
+  },
+  "appearance": {
+    "theme": "glass",
+    "accent_color": "#007AFF",
+    "border_color": "#FFFFFF40",
+    "shadow_enabled": true,
+    "reduce_motion": false
+  },
+  "animations": {
+    "enabled": true,
+    "genie_enabled": true,
+    "bounce_enabled": true,
+    "magnification_enabled": true,
+    "flyout_open_duration": 200
+  },
+  "switcher": {
+    "enabled": true,
+    "replace_alt_tab": true,
+    "show_windows_per_app": false,
+    "show_previews": true
+  },
+  "widgets": {
+    "clock": { "visible": true, "x": 50, "y": 50, "size": 200 },
+    "date": { "visible": true, "x": 300, "y": 50, "size": 180 },
+    "battery": { "visible": true, "x": 550, "y": 50, "size": 160 },
+    "system": { "visible": true, "x": 800, "y": 50, "size": 240 }
+  },
+  "applications": {
+    "pinned": [],
+    "recent": [],
+    "badges": {}
+  },
+  "system": {
+    "start_on_boot": false,
+    "hide_taskbar": false,
+    "fullscreen_hide": true,
+    "check_updates": true
+  },
+  "language": "en",
+  "updates": {
+    "enabled": true,
+    "endpoint": "",
+    "check_interval_hours": 24
+  },
+  "advanced": {
+    "debug_logging": false,
+    "disable_graphics_capture": false,
+    "disable_genie_gpu": false,
+    "max_icon_cache_size": 200
+  }
+}
